@@ -1,0 +1,145 @@
+ h1 {
+            font-weight: 700;
+            font-size: 64px;
+            line-height: 100px;
+            letter-spacing: 0px;
+            color: white;
+        }
+
+        a,
+        button {
+            font-weight: 600;
+            font-size: 18px;
+            line-height: 28px;
+            letter-spacing: 0px;
+        }
+
+        p {
+            font-weight: 600;
+            font-size: 18px;
+            line-height: 28px;
+            letter-spacing: 0px;
+            color: white;
+        }
+
+        h2 {
+            font-weight: 700;
+            font-size: 48px;
+            line-height: 48px;
+            letter-spacing: 0px;
+            text-align: center;
+            color: white;
+        }
+
+        h4 {
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 28px;
+            letter-spacing: 0px;
+            text-align: center;
+            color: #79C8C7;
+        }
+
+        h5 {
+            font-weight: 500;
+            font-size: 15px;
+            line-height: 25px;
+            letter-spacing: 0px;
+            text-align: center;
+            color: white;
+        }
+
+        .ready {
+            font-weight: 700;
+            font-size: 48px;
+            line-height: 48px;
+            letter-spacing: 0px;
+            color: #012F34;
+        }
+
+        select,
+        select:hover,
+        select:active,
+        select:focus {
+            outline: none;
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-weight: 700;
+                font-size: 64px;
+                line-height: 56px;
+                letter-spacing: 0px;
+                text-align: center;
+            }
+
+            a {
+                font-weight: 600;
+                font-size: 18px;
+                line-height: 28px;
+                letter-spacing: 0px;
+            }
+
+            p {
+                font-weight: 600;
+                font-size: 15px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                text-align: center;
+            }
+
+            h2 {
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 32px;
+                letter-spacing: 0px;
+                text-align: center;
+            }
+
+
+        }
+
+        @media (max-width: 375px) {
+            select {
+                display: flex;
+            }
+
+            h2 {
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 32px;
+                letter-spacing: 0px;
+                text-align: center;
+            }
+
+            .box{
+                margin-left: 0px;
+            }
+
+            .lastchild{
+                top: 1625px;
+            }
+
+            .three-boxes {
+                height: 1200px;
+            }
+
+            select{
+                background-image: url('./Group 2 (1).png');
+            }
+
+            .logots{
+                background-color: #012F34;
+                padding-top: 75px;
+            }
+
+            .logos{
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+
+            .logotype{
+                width: auto;
+            }
